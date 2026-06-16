@@ -1,0 +1,16 @@
+{
+  "name": "ams-app",
+  "type": "module",
+  "dependencies": {
+    "ams": "file:../ams",
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.5.0"
+  }
+}
